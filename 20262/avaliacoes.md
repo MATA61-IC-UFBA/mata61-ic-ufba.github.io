@@ -15,6 +15,15 @@ Descrição dos métodos de avaliação do semestre.
 
 Projeto e implementação de um intepretador para uma linguagem simples e de alto nível.
 
+Ver descrição no SIGAA:
+
+* M1 (15%)
+* M2-A (20%)
+* M2-B (20%)
+* M3 (30%)
+* M4 (10%)
+* Apresentação final (5%)
+
 ## Exercícios
 
 * E1 - Flex e análise léxica
@@ -26,12 +35,10 @@ Projeto e implementação de um intepretador para uma linguagem simples e de alt
 
 ## Provas
 
-* P1 - Análise léxica e sintática
-* P2 - Análise semântica e interpretação
+* P1 - Todo o assunto (cancelada; peso transferido para o M3)
 
 ## Pesos
 
-* Trabalho prático de implementação (40% da nota final)
-* Prova 1 e Prova 2 (25% cada)
-* Exercícios (10% da nota final)
+* Trabalho prático de implementação (75% da nota final)
+* Exercícios (25% da nota final)
 
