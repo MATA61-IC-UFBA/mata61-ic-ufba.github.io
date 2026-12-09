@@ -9,7 +9,9 @@ kickoff:
 
 # Slides
 
-- [RI](./aula-representacao-intermediaria)
 
+- [Representação Intermediária]](./aula-representacao-intermediaria)
+- [Organização de Memória](./aula-organizacao-memoria)
+- Geração de Código
 
 
